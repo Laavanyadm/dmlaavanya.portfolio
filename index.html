@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laavanya D.M. | Clinical Embryologist & Reproductive Scientist</title>
+<meta name="description" content="D.M. Laavanya — Aspiring Clinical Embryologist with hands-on IVF laboratory experience at Gunasheela Fertility Centre. Specialising in ART, embryo culture, cryopreservation and reproductive genetics.">
+<meta name="keywords" content="Clinical Embryologist, IVF, Embryology, ART, Reproductive Science, Gunasheela, Bengaluru, ICSI, Cryopreservation, PGT">
+<meta property="og:title" content="Laavanya D.M. | Clinical Embryologist">
+<meta property="og:description" content="Emerging Clinical Embryologist dedicated to advancing reproductive medicine through scientific precision and compassionate care.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cormorant+Garamond:wght@600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0a1628;
+  --navy-mid: #112240;
+  --navy-light: #1a3a5c;
+  --teal: #0d9488;
+  --teal-light: #5eead4;
+  --blue: #3b82f6;
+  --blue-soft: #dbeafe;
+  --silver: #94a3b8;
+  --silver-light: #e2e8f0;
+  --white: #ffffff;
+  --off-white: #f8fafc;
+  --text-dark: #0f172a;
+  --text-mid: #334155;
+  --text-light: #64748b;
+  --text-muted: #94a3b8;
+  --border: rgba(148,163,184,0.15);
+  --border-med: rgba(148,163,184,0.25);
+  --transition: 0.4s cubic-bezier(0.4,0,0.2,1);
+  --transition-fast: 0.2s cubic-bezier(0.4,0,0.2,1);
+}
+[data-theme="dark"] {
+  --bg: #060d1a;
+  --bg-card: #0d1b2e;
+  --bg-subtle: #111f35;
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-accent: #5eead4;
+  --border-color: rgba(94,234,212,0.1);
+  --border-med: rgba(94,234,212,0.2);
+  --nav-bg: rgba(6,13,26,0.92);
+  --hero-text: #ffffff;
+}
+[data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-accent: #0d9488;
+  --border-color: rgba(15,23,42,0.08);
+  --border-med: rgba(15,23,42,0.15);
+  --nav-bg: rgba(248,250,252,0.92);
+  --hero-text: #0f172a;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--bg);
+  color:var(--text-primary);
+  line-height:1.7;
+  transition:background var(--transition),color var(--transition);
+  overflow-x:hidden;
+}
+
+/* Loading */
+#loader{
+  position:fixed;inset:0;
+  background:var(--navy);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  z-index:9999;
+  transition:opacity 0.6s ease, visibility 0.6s ease;
+}
+#loader.hidden{opacity:0;visibility:hidden}
+.loader-dna{
+  display:flex;gap:6px;margin-bottom:24px;
+}
+.loader-dna span{
+  width:6px;height:40px;
+  background:var(--teal-light);
+  border-radius:3px;
+  animation:dnaLoad 1.2s ease-in-out infinite;
+}
+.loader-dna span:nth-child(2){animation-delay:0.15s}
+.loader-dna span:nth-child(3){animation-delay:0.3s}
+.loader-dna span:nth-child(4){animation-delay:0.45s}
+.loader-dna span:nth-child(5){animation-delay:0.6s}
+@keyframes dnaLoad{
+  0%,100%{transform:scaleY(0.3);opacity:0.4}
+  50%{transform:scaleY(1);opacity:1}
+}
+.loader-name{
+  color:var(--white);
+  font-size:15px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+  font-weight:300;
+  opacity:0.7;
+}
+
+/* Nav */
+nav{
+  position:fixed;top:0;left:0;right:0;
+  height:68px;
+  background:var(--nav-bg);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--border-color);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 40px;
+  z-index:1000;
+  transition:all var(--transition);
+}
+.nav-logo{
+  font-family:'Playfair Display',serif;
+  font-size:18px;
+  font-weight:500;
+  color:var(--text-primary);
+  text-decoration:none;
+  letter-spacing:0.5px;
+}
+.nav-logo span{color:var(--text-accent)}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+.nav-links a{
+  font-size:13px;
+  font-weight:400;
+  color:var(--text-secondary);
+  text-decoration:none;
+  letter-spacing:0.5px;
+  transition:color var(--transition-fast);
+}
+.nav-links a:hover{color:var(--text-accent)}
+.nav-actions{display:flex;align-items:center;gap:16px}
+.theme-toggle{
+  background:none;border:1px solid var(--border-med);
+  width:36px;height:36px;border-radius:50%;
+  cursor:pointer;color:var(--text-secondary);
+  font-size:15px;
+  display:flex;align-items:center;justify-content:center;
+  transition:all var(--transition-fast);
+}
+.theme-toggle:hover{border-color:var(--text-accent);color:var(--text-accent)}
+.nav-cta{
+  background:var(--text-accent);
+  color:var(--white);
+  padding:8px 20px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:500;
+  text-decoration:none;
+  transition:opacity var(--transition-fast);
+  border:none;cursor:pointer;
+}
+.nav-cta:hover{opacity:0.85}
+.hamburger{display:none;background:none;border:none;cursor:pointer;color:var(--text-primary)}
+
+/* Hero */
+#hero{
+  min-height:100vh;
+  display:flex;align-items:center;
+  padding:120px 80px 80px;
+  position:relative;
+  overflow:hidden;
+}
+.hero-bg{
+  position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 50% at 70% 50%,
+      rgba(13,148,136,0.06) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%,
+      rgba(59,130,246,0.04) 0%, transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;align-items:center;
+  max-width:1200px;margin:0 auto;width:100%;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;font-weight:500;
+  letter-spacing:2px;text-transform:uppercase;
+  color:var(--text-accent);
+  margin-bottom:24px;
+}
+.hero-eyebrow::before{
+  content:'';width:24px;height:1px;
+  background:var(--text-accent);
+}
+.hero-name{
+  font-family:'Cinzel',serif;
+  font-size:clamp(48px,7vw,96px);
+  font-weight:700;
+  line-height:1.1;
+  color:#ffffff;
+  margin-bottom:8px;
+  letter-spacing:5px;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.hero-name .name-highlight{
+  padding-bottom:4px;
+}
+.hero-title{
+  font-size:15px;
+  color:var(--text-secondary);
+  font-weight:400;
+  letter-spacing:1px;
+  margin-bottom:28px;
+  text-transform:uppercase;
+}
+.hero-desc{
+  font-size:17px;
+  color:var(--text-secondary);
+  line-height:1.8;
+  max-width:480px;
+  margin-bottom:40px;
+}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap}
+.btn-primary{
+  background:var(--text-accent);
+  color:white;
+  padding:13px 28px;
+  border-radius:8px;
+  font-size:14px;font-weight:500;
+  text-decoration:none;
+  transition:opacity var(--transition-fast);
+  display:inline-flex;align-items:center;gap:8px;
+}
+.btn-primary:hover{opacity:0.85}
+.btn-secondary{
+  border:1px solid var(--border-med);
+  color:var(--text-primary);
+  padding:13px 28px;
+  border-radius:8px;
+  font-size:14px;font-weight:500;
+  text-decoration:none;
+  transition:all var(--transition-fast);
+  display:inline-flex;align-items:center;gap:8px;
+}
+.btn-secondary:hover{border-color:var(--text-accent);color:var(--text-accent)}
+.hero-stats{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:16px;margin-top:48px;
+}
+.stat-card{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:12px;
+  padding:20px;
+  transition:border-color var(--transition-fast);
+}
+.stat-card:hover{border-color:var(--border-med)}
+.stat-num{
+  font-size:28px;font-weight:600;
+  color:var(--text-primary);
+  line-height:1;margin-bottom:4px;
+}
+.stat-num span{color:var(--text-accent)}
+.stat-label{font-size:12px;color:var(--text-secondary);letter-spacing:0.5px}
+
+/* Hero visual */
+.hero-visual{
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-avatar-wrap{
+  width:360px;height:360px;
+  border-radius:50%;
+  border:1px solid var(--border-med);
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-avatar{
+  width:300px;height:300px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--bg-subtle) 0%,var(--bg-card) 100%);
+  border:1px solid var(--border-color);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;
+  font-size:80px;
+  color:var(--text-accent);
+  font-style:italic;
+  font-weight:400;
+}
+.orbit{
+  position:absolute;inset:-30px;
+  border-radius:50%;
+  border:1px dashed var(--border-med);
+  animation:spin 20s linear infinite;
+}
+.orbit-dot{
+  position:absolute;top:-5px;left:50%;
+  transform:translateX(-50%);
+  width:10px;height:10px;
+  background:var(--text-accent);
+  border-radius:50%;
+}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.floating-badge{
+  position:absolute;
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:10px;
+  padding:10px 14px;
+  font-size:12px;
+  color:var(--text-secondary);
+  display:flex;align-items:center;gap:8px;
+  animation:float 3s ease-in-out infinite;
+  box-shadow:0 4px 20px rgba(0,0,0,0.06);
+}
+.floating-badge .dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--text-accent);
+  flex-shrink:0;
+}
+.badge-1{top:20%;left:-30px;animation-delay:0s}
+.badge-2{bottom:25%;right:-40px;animation-delay:1s}
+.badge-3{bottom:10%;left:-10px;animation-delay:2s}
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
+}
+
+/* Sections */
+section{padding:100px 80px}
+.section-inner{max-width:1200px;margin:0 auto}
+.section-label{
+  font-size:11px;font-weight:500;
+  letter-spacing:3px;text-transform:uppercase;
+  color:var(--text-accent);
+  margin-bottom:16px;
+  display:flex;align-items:center;gap:10px;
+}
+.section-label::after{content:'';flex:1;height:1px;background:var(--border-color)}
+.section-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(28px,3vw,40px);
+  font-weight:400;
+  color:var(--text-primary);
+  line-height:1.25;
+  margin-bottom:16px;
+}
+.section-sub{
+  font-size:16px;color:var(--text-secondary);
+  max-width:560px;line-height:1.75;
+  margin-bottom:60px;
+}
+
+/* About */
+#about{background:var(--bg)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.about-text p{font-size:16px;color:var(--text-secondary);line-height:1.85;margin-bottom:20px}
+.about-text p strong{color:var(--text-primary);font-weight:500}
+.values-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.value-chip{
+  background:var(--bg-subtle);
+  border:1px solid var(--border-color);
+  border-radius:8px;
+  padding:12px 16px;
+  font-size:13px;
+  color:var(--text-secondary);
+  display:flex;align-items:center;gap:10px;
+  transition:all var(--transition-fast);
+}
+.value-chip:hover{border-color:var(--text-accent);color:var(--text-primary)}
+.value-chip .vdot{width:6px;height:6px;border-radius:50%;background:var(--text-accent);flex-shrink:0}
+.philosophy-card{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:16px;
+  padding:40px;
+}
+.philosophy-card blockquote{
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  font-weight:400;
+  font-style:italic;
+  color:var(--text-primary);
+  line-height:1.6;
+  margin-bottom:24px;
+}
+.philosophy-card cite{
+  font-size:13px;color:var(--text-accent);
+  font-style:normal;letter-spacing:1px;text-transform:uppercase;
+}
+
+/* Journey / Timeline */
+#journey{background:var(--bg-subtle)}
+.timeline{position:relative;padding-left:32px}
+.timeline::before{
+  content:'';
+  position:absolute;left:0;top:0;bottom:0;
+  width:1px;background:var(--border-med);
+}
+.timeline-item{
+  position:relative;
+  margin-bottom:48px;
+  opacity:0;transform:translateX(-20px);
+  transition:all 0.5s ease;
+}
+.timeline-item.visible{opacity:1;transform:translateX(0)}
+.timeline-dot{
+  position:absolute;
+  left:-37px;top:4px;
+  width:10px;height:10px;
+  border-radius:50%;
+  background:var(--text-accent);
+  border:2px solid var(--bg-subtle);
+  z-index:1;
+}
+.timeline-period{
+  font-size:11px;letter-spacing:2px;text-transform:uppercase;
+  color:var(--text-accent);font-weight:500;
+  margin-bottom:6px;
+}
+.timeline-role{
+  font-size:18px;font-weight:500;
+  color:var(--text-primary);margin-bottom:4px;
+}
+.timeline-org{font-size:14px;color:var(--text-secondary);margin-bottom:12px}
+.timeline-desc{font-size:14px;color:var(--text-secondary);line-height:1.7}
+.timeline-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:4px;
+  padding:3px 10px;
+  font-size:11px;
+  color:var(--text-secondary);
+  letter-spacing:0.5px;
+}
+
+/* Skills */
+#skills{background:var(--bg)}
+.skills-layout{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.skill-category{margin-bottom:40px}
+.skill-cat-title{
+  font-size:12px;font-weight:500;
+  letter-spacing:2px;text-transform:uppercase;
+  color:var(--text-accent);
+  margin-bottom:20px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--border-color);
+}
+.skill-list{display:flex;flex-wrap:wrap;gap:8px}
+.skill-pill{
+  background:var(--bg-subtle);
+  border:1px solid var(--border-color);
+  border-radius:6px;
+  padding:6px 14px;
+  font-size:13px;
+  color:var(--text-secondary);
+  transition:all var(--transition-fast);
+}
+.skill-pill:hover{
+  background:rgba(13,148,136,0.08);
+  border-color:rgba(13,148,136,0.3);
+  color:var(--text-primary);
+}
+.skill-pill.highlight{
+  background:rgba(13,148,136,0.06);
+  border-color:rgba(13,148,136,0.2);
+  color:var(--text-primary);
+}
+.lab-workflow{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:16px;
+  padding:32px;
+}
+.workflow-title{
+  font-size:13px;font-weight:500;
+  letter-spacing:1.5px;text-transform:uppercase;
+  color:var(--text-secondary);
+  margin-bottom:24px;
+}
+.workflow-step{
+  display:flex;align-items:flex-start;gap:16px;
+  margin-bottom:20px;
+  padding-bottom:20px;
+  border-bottom:1px solid var(--border-color);
+}
+.workflow-step:last-child{border-bottom:none;margin-bottom:0;padding-bottom:0}
+.step-num{
+  width:28px;height:28px;border-radius:50%;
+  background:rgba(13,148,136,0.1);
+  border:1px solid rgba(13,148,136,0.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:600;
+  color:var(--text-accent);
+  flex-shrink:0;
+}
+.step-content{}
+.step-name{font-size:14px;font-weight:500;color:var(--text-primary);margin-bottom:2px}
+.step-detail{font-size:12px;color:var(--text-secondary)}
+
+/* Research */
+#research{background:var(--bg-subtle)}
+.research-card{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:20px;
+  padding:52px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+.research-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:rgba(13,148,136,0.08);
+  border:1px solid rgba(13,148,136,0.2);
+  border-radius:20px;
+  padding:4px 14px;
+  font-size:11px;font-weight:500;
+  letter-spacing:1px;text-transform:uppercase;
+  color:var(--text-accent);
+  margin-bottom:20px;
+}
+.research-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(20px,2.5vw,28px);
+  font-weight:400;
+  color:var(--text-primary);
+  line-height:1.4;
+  margin-bottom:20px;
+}
+.research-desc{font-size:15px;color:var(--text-secondary);line-height:1.8}
+.research-meta{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.meta-item{
+  background:var(--bg-subtle);
+  border-radius:10px;
+  padding:16px;
+}
+.meta-label{font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px}
+.meta-val{font-size:13px;color:var(--text-primary);font-weight:500}
+.research-visual{
+  display:flex;flex-direction:column;gap:16px;
+}
+.finding-bar{background:var(--bg-subtle);border-radius:10px;padding:20px}
+.finding-label{font-size:12px;color:var(--text-secondary);margin-bottom:10px}
+.bar-track{background:var(--border-color);border-radius:4px;height:6px;overflow:hidden}
+.bar-fill{
+  height:100%;border-radius:4px;
+  background:var(--text-accent);
+  transition:width 1.5s cubic-bezier(0.4,0,0.2,1);
+  width:0;
+}
+.bar-fill.animated{width:var(--w)}
+
+/* Conferences */
+#conferences{background:var(--bg)}
+.conf-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.conf-card{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:16px;
+  padding:32px;
+  transition:all var(--transition);
+  position:relative;
+  overflow:hidden;
+}
+.conf-card::before{
+  content:'';
+  position:absolute;top:0;left:0;right:0;height:2px;
+  background:var(--text-accent);
+  transform:scaleX(0);transform-origin:left;
+  transition:transform var(--transition);
+}
+.conf-card:hover{border-color:var(--border-med);transform:translateY(-4px)}
+.conf-card:hover::before{transform:scaleX(1)}
+.conf-icon{
+  width:44px;height:44px;
+  background:rgba(13,148,136,0.08);
+  border:1px solid rgba(13,148,136,0.15);
+  border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;margin-bottom:20px;
+}
+.conf-year{font-size:11px;color:var(--text-accent);letter-spacing:2px;text-transform:uppercase;margin-bottom:8px;font-weight:500}
+.conf-name{font-size:16px;font-weight:500;color:var(--text-primary);line-height:1.4;margin-bottom:10px}
+.conf-detail{font-size:13px;color:var(--text-secondary);line-height:1.6}
+
+/* Vision */
+#vision{background:var(--bg-subtle)}
+.vision-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:20px}
+.vision-card{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:16px;
+  padding:32px;
+  transition:border-color var(--transition-fast);
+}
+.vision-card:hover{border-color:var(--border-med)}
+.vision-icon{font-size:28px;margin-bottom:16px}
+.vision-head{font-size:15px;font-weight:500;color:var(--text-primary);margin-bottom:10px}
+.vision-body{font-size:13px;color:var(--text-secondary);line-height:1.7}
+
+/* Contact */
+#contact{background:var(--bg)}
+.contact-inner{
+  max-width:700px;margin:0 auto;text-align:center;
+}
+.contact-inner .section-label{justify-content:center}
+.contact-inner .section-label::after{display:none}
+.contact-subtitle{font-size:17px;color:var(--text-secondary);line-height:1.8;margin-bottom:48px}
+.contact-card{
+  background:var(--bg-card);
+  border:1px solid var(--border-color);
+  border-radius:20px;
+  padding:48px;
+}
+.contact-items{display:flex;flex-direction:column;gap:20px;margin-bottom:36px}
+.contact-row{
+  display:flex;align-items:center;gap:16px;
+  padding:16px 20px;
+  background:var(--bg-subtle);
+  border-radius:10px;
+  text-align:left;
+}
+.contact-ico{
+  width:36px;height:36px;
+  background:rgba(13,148,136,0.08);
+  border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;flex-shrink:0;
+}
+.contact-info-label{font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px}
+.contact-info-val{font-size:14px;color:var(--text-primary);font-weight:400}
+.contact-cta{
+  background:var(--text-accent);color:white;
+  padding:14px 32px;border-radius:8px;
+  font-size:14px;font-weight:500;
+  text-decoration:none;
+  display:inline-flex;align-items:center;gap:8px;
+  transition:opacity var(--transition-fast);
+}
+.contact-cta:hover{opacity:0.85}
+
+/* Footer */
+footer{
+  background:var(--bg-subtle);
+  border-top:1px solid var(--border-color);
+  padding:32px 80px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.footer-name{
+  font-family:'Playfair Display',serif;
+  font-size:16px;color:var(--text-primary);
+}
+.footer-copy{font-size:12px;color:var(--text-muted)}
+
+/* Back to top */
+#btt{
+  position:fixed;bottom:32px;right:32px;
+  width:44px;height:44px;
+  background:var(--text-accent);
+  border:none;border-radius:50%;
+  color:white;font-size:18px;
+  cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;
+  transition:all var(--transition-fast);
+  z-index:500;
+}
+#btt.show{opacity:1;visibility:visible}
+#btt:hover{opacity:0.85;transform:translateY(-2px)}
+
+/* Fade in animation */
+.fade-in{opacity:0;transform:translateY(24px);transition:opacity 0.6s ease,transform 0.6s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+
+/* Mobile nav */
+.mobile-nav{
+  display:none;
+  position:fixed;inset:0;
+  background:var(--nav-bg);
+  backdrop-filter:blur(20px);
+  z-index:999;
+  flex-direction:column;
+  align-items:center;justify-content:center;
+  gap:32px;
+}
+.mobile-nav.open{display:flex}
+.mobile-nav a{
+  font-size:22px;color:var(--text-primary);
+  text-decoration:none;font-weight:300;
+  transition:color var(--transition-fast);
+}
+.mobile-nav a:hover{color:var(--text-accent)}
+.mobile-close{
+  position:absolute;top:24px;right:24px;
+  background:none;border:none;font-size:28px;
+  color:var(--text-primary);cursor:pointer;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  nav{padding:0 24px}
+  .nav-links{display:none}
+  .hamburger{display:block;font-size:22px}
+  section{padding:80px 24px}
+  #hero{padding:100px 24px 60px}
+  .hero-grid{grid-template-columns:1fr;gap:48px}
+  .hero-visual{order:-1}
+  .hero-avatar-wrap{width:240px;height:240px}
+  .hero-avatar{width:200px;height:200px;font-size:56px}
+  .badge-1,.badge-2,.badge-3{display:none}
+  .about-grid,.skills-layout,.research-card{grid-template-columns:1fr}
+  .conf-grid,.vision-grid{grid-template-columns:1fr}
+  footer{flex-direction:column;gap:12px;text-align:center;padding:24px}
+}
+</style>
+</head>
+<body data-theme="dark">
+
+<!-- Loader -->
+<div id="loader">
+  <div class="loader-dna">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="loader-name">Laavanya D.M.</div>
+</div>
+
+<!-- Nav -->
+<nav>
+  <a href="#hero" class="nav-logo">DM<span>.</span>L</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#conferences">Conferences</a></li>
+    <li><a href="#vision">Vision</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">&#9680;</button>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+    <button class="hamburger" onclick="openMenu()" aria-label="Open menu">&#9776;</button>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="closeMenu()">&#10005;</button>
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#journey" onclick="closeMenu()">Journey</a>
+  <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#research" onclick="closeMenu()">Research</a>
+  <a href="#conferences" onclick="closeMenu()">Conferences</a>
+  <a href="#vision" onclick="closeMenu()">Vision</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- Hero -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Clinical Embryologist</div>
+      <h1 class="hero-name">DM <span class="name-highlight">LAAVANYA</span></h1>
+      <p class="hero-desc">
+        Dedicated to advancing reproductive medicine through scientific precision, evidence-based laboratory practice, and compassionate patient care — helping families achieve the outcomes they dream of.
+      </p>
+      <div class="hero-actions">
+        <a href="#journey" class="btn-primary">Explore My Journey &#8594;</a>
+        <a href="#contact" class="btn-secondary">Work With Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-num"><span id="c1">0</span>+</div>
+          <div class="stat-label">Hands-on ART Procedures</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num"><span id="c2">0</span></div>
+          <div class="stat-label">International Conferences</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num"><span id="c3">0</span></div>
+          <div class="stat-label">Clinical Internships</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num"><span id="c4">0</span></div>
+          <div class="stat-label">Languages Spoken</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-avatar-wrap">
+        <div class="orbit"><div class="orbit-dot"></div></div>
+        <div class="hero-avatar">L</div>
+      </div>
+      <div class="floating-badge badge-1">
+        <div class="dot"></div>
+        M.Sc Clinical Embryology
+      </div>
+      <div class="floating-badge badge-2">
+        <div class="dot"></div>
+        Gunasheela Fertility Centre
+      </div>
+      <div class="floating-badge badge-3">
+        <div class="dot"></div>
+        Trainee Embryologist
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div>
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Science, precision,<br>and a purpose</h2>
+        <div class="about-text">
+          <p>I am <strong>D M Laavanya</strong>, an aspiring Clinical Embryologist completed my M.Sc at JSS Medical College, JSSAHER — with hands-on training at one of India's foremost fertility centres, Gunasheela in Bengaluru.</p>
+          <p>My journey into reproductive science is driven by a deep belief: that every laboratory decision carries profound human significance. Behind every dish prepared, every embryo cultured, every vitrification cycle — there is a family waiting, hoping.</p>
+          <p>I combine <strong>technical rigour with genuine curiosity</strong>, constantly seeking to understand not just the <em>how</em> but the <em>why</em> of every procedure. My background in Genetics and Microbiology gives me a strong scientific foundation; my clinical training has sharpened my precision, patience, and accountability.</p>
+          <p>I am passionate about emerging technologies in ART — from AI-assisted embryo selection to advanced PGT — and committed to growing as a scientist who bridges evidence-based practice with compassionate care.</p>
+        </div>
+        <div class="values-grid" style="margin-top:32px">
+          <div class="value-chip"><div class="vdot"></div>Scientific Precision</div>
+          <div class="value-chip"><div class="vdot"></div>Continuous Learning</div>
+          <div class="value-chip"><div class="vdot"></div>Laboratory Excellence</div>
+          <div class="value-chip"><div class="vdot"></div>Compassionate Care</div>
+          <div class="value-chip"><div class="vdot"></div>Ethical Practice</div>
+          <div class="value-chip"><div class="vdot"></div>Innovation-Minded</div>
+        </div>
+      </div>
+      <div>
+        <div class="philosophy-card fade-in">
+          <blockquote>
+            "In the embryology laboratory, every moment demands both scientific mastery and human empathy. I am here to bring both — in equal measure."
+          </blockquote>
+          <cite>— D M Laavanya</cite>
+          <hr style="border:none;border-top:1px solid var(--border-color);margin:28px 0">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+            <div>
+              <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">Education</div>
+              <div style="font-size:14px;color:var(--text-primary);font-weight:500">M.Sc Clinical Embryology</div>
+              <div style="font-size:12px;color:var(--text-secondary)">JSS Medical College, 2024–26</div>
+            </div>
+            <div>
+              <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">Training</div>
+              <div style="font-size:14px;color:var(--text-primary);font-weight:500">Trainee Embryologist</div>
+              <div style="font-size:12px;color:var(--text-secondary)">Gunasheela, Bengaluru</div>
+            </div>
+            <div>
+              <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">Background</div>
+              <div style="font-size:14px;color:var(--text-primary);font-weight:500">B.Sc Genetics & Microbiology</div>
+              <div style="font-size:12px;color:var(--text-secondary)">MS Ramaiah College, 2020–23</div>
+            </div>
+            <div>
+              <div style="font-size:11px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:6px">Location</div>
+              <div style="font-size:14px;color:var(--text-primary);font-weight:500">Bengaluru, Karnataka</div>
+              <div style="font-size:12px;color:var(--text-secondary)">India</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Journey -->
+<section id="journey">
+  <div class="section-inner">
+    <div class="section-label">My Journey</div>
+    <h2 class="section-title">From genetics to the IVF laboratory</h2>
+    <p class="section-sub">A path shaped by curiosity, hands-on learning, and a growing commitment to reproductive medicine.</p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2025 – 2026</div>
+        <div class="timeline-role">Trainee Embryologist</div>
+        <div class="timeline-org">Gunasheela Fertility Centre, Bengaluru</div>
+        <div class="timeline-desc">
+          Immersed in the full spectrum of clinical embryology — from andrology and oocyte handling to embryo culture, cryopreservation, and patient counselling. Assisted in OT procedures including OPU, TESA, and PESA. Observed advanced techniques such as embryo biopsy for PGT-A/M, laser-assisted hatching, FISH, NIPT, and NGS-based chromosomal screening.
+        </div>
+        <div class="timeline-tags">
+          <span class="tag">ICSI</span><span class="tag">Vitrification</span><span class="tag">PGT-A/M</span><span class="tag">Embryo Culture</span><span class="tag">Cryopreservation</span><span class="tag">OPU</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2024</div>
+        <div class="timeline-role">M.Sc Clinical Embryology</div>
+        <div class="timeline-org">JSS Medical College, JSSAHER, Mysuru</div>
+        <div class="timeline-desc">
+          Deepening theoretical and clinical knowledge in reproductive medicine, embryology science, and ART laboratory practice — combining academic rigour with active clinical exposure.
+        </div>
+        <div class="timeline-tags">
+          <span class="tag">ART</span><span class="tag">Reproductive Biology</span><span class="tag">Clinical Science</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2024</div>
+        <div class="timeline-role">Intern — Cytogenetics & Pathology</div>
+        <div class="timeline-org">Kidwai Memorial Institute of Oncology, Bengaluru</div>
+        <div class="timeline-desc">
+          Trained in cytogenetics techniques including G-banding, karyotyping, and culture media preparation. Observed histopathology, hematology, immunohistochemistry, and FISH diagnostics — building a strong foundation in genetic laboratory methodology.
+        </div>
+        <div class="timeline-tags">
+          <span class="tag">Karyotyping</span><span class="tag">FISH</span><span class="tag">G-Banding</span><span class="tag">Histopathology</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2023 – 2024</div>
+        <div class="timeline-role">Research Intern</div>
+        <div class="timeline-org">Ramaiah University of Applied Sciences, Bengaluru</div>
+        <div class="timeline-desc">
+          Conducted research on wound-healing and antimicrobial properties of Cissus quadrangularis, applying microbiological assay design and statistical analysis — developing core scientific research competencies.
+        </div>
+        <div class="timeline-tags">
+          <span class="tag">Research</span><span class="tag">Statistical Analysis</span><span class="tag">Microbiology</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2022 – 2023</div>
+        <div class="timeline-role">Internship Trainee</div>
+        <div class="timeline-org">Stroma Lifesciences Pvt. Ltd., Bengaluru</div>
+        <div class="timeline-desc">
+          Introduction to animal cell culture, tissue culture, and foundational microbiology — sparking my passion for life science laboratory environments.
+        </div>
+        <div class="timeline-tags">
+          <span class="tag">Cell Culture</span><span class="tag">Tissue Culture</span><span class="tag">Microbiology</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-period">2020 – 2023</div>
+        <div class="timeline-role">B.Sc Genetics & Microbiology</div>
+        <div class="timeline-org">MS Ramaiah College of Arts, Science & Commerce, BCU</div>
+        <div class="timeline-desc">
+          Built a rigorous scientific foundation in genetics, microbiology, and laboratory science — the bedrock on which my embryology career rests.
+        </div>
+        <div class="timeline-tags">
+          <span class="tag">Genetics</span><span class="tag">Microbiology</span><span class="tag">Laboratory Science</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-label">Clinical Skills</div>
+    <h2 class="section-title">IVF laboratory expertise</h2>
+    <p class="section-sub">Hands-on competencies built through intensive clinical training in a high-volume IVF centre.</p>
+    <div class="skills-layout">
+      <div>
+        <div class="skill-category">
+          <div class="skill-cat-title">Andrology</div>
+          <div class="skill-list">
+            <span class="skill-pill highlight">Semen Analysis</span>
+            <span class="skill-pill highlight">DFI Testing</span>
+            <span class="skill-pill">DGC Preparation</span>
+            <span class="skill-pill">Swim-Up Preparation</span>
+            <span class="skill-pill">Sperm Immobilisation</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-title">Embryology & Gamete Handling</div>
+          <div class="skill-list">
+            <span class="skill-pill highlight">Oocyte Screening</span>
+            <span class="skill-pill highlight">Denudation</span>
+            <span class="skill-pill">Dish Preparation</span>
+            <span class="skill-pill">Follicular Fluid Scanning</span>
+            <span class="skill-pill highlight">ICSI (Under Training)</span>
+            <span class="skill-pill">Embryo Loading (ET)</span>
+            <span class="skill-pill">Fertilization Check</span>
+            <span class="skill-pill">Embryo Grading</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-title">Cryobiology</div>
+          <div class="skill-list">
+            <span class="skill-pill highlight">Oocyte Vitrification</span>
+            <span class="skill-pill highlight">Embryo Vitrification</span>
+            <span class="skill-pill">Thawing</span>
+            <span class="skill-pill">Cryopreservation Protocols</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-title">Advanced & Observed</div>
+          <div class="skill-list">
+            <span class="skill-pill">Laser-Assisted Hatching</span>
+            <span class="skill-pill">Embryo Biopsy (PGS)</span>
+            <span class="skill-pill">PGT-A / PGT-M</span>
+            <span class="skill-pill">NGS & WGA</span>
+            <span class="skill-pill">FISH Analysis</span>
+            <span class="skill-pill">NIPT</span>
+            <span class="skill-pill">Karyotyping</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <div class="skill-cat-title">Software & Tools</div>
+          <div class="skill-list">
+            <span class="skill-pill">Electronic Witnessing System</span>
+            <span class="skill-pill">PSPP</span><span class="skill-pill">MedCalc</span>
+            <span class="skill-pill">Zotero</span><span class="skill-pill">Jamovi</span>
+            <span class="skill-pill">MS Office Suite</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="lab-workflow">
+          <div class="workflow-title">IVF Laboratory Workflow</div>
+          <div class="workflow-step">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <div class="step-name">Stimulation & Monitoring</div>
+              <div class="step-detail">Follicular fluid scanning, patient preparation, documentation</div>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <div class="step-name">Oocyte Retrieval</div>
+              <div class="step-detail">OPU assistance, follicular fluid processing, oocyte identification & grading</div>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <div class="step-name">Fertilisation</div>
+              <div class="step-detail">Sperm preparation (DGC/swim-up), ICSI, IVF insemination, dish preparation</div>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">04</div>
+            <div class="step-content">
+              <div class="step-name">Embryo Culture</div>
+              <div class="step-detail">Fertilisation check, cleavage monitoring, blastocyst culture, grading</div>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">05</div>
+            <div class="step-content">
+              <div class="step-name">Embryo Transfer / Cryopreservation</div>
+              <div class="step-detail">Embryo loading, transfer coordination, vitrification, thawing protocols</div>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <div class="step-num">06</div>
+            <div class="step-content">
+              <div class="step-name">Quality & Documentation</div>
+              <div class="step-detail">Electronic witnessing, ART protocol documentation, patient counselling</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Research -->
+<section id="research">
+  <div class="section-inner">
+    <div class="section-label">Research</div>
+    <h2 class="section-title">Evidence-based inquiry</h2>
+    <p class="section-sub">Applying statistical rigour to clinical questions that matter in reproductive medicine.</p>
+    <div class="research-card fade-in">
+      <div>
+        <div class="research-badge">&#9654; M.Sc Dissertation</div>
+        <h3 class="research-title">Evaluating the Correlation Between Insemination Timings and Pregnancy Outcome After Intrauterine Insemination</h3>
+        <p class="research-desc">
+          This research investigates how precise insemination timing influences pregnancy outcomes in IUI cycles. Through careful statistical analysis and clinical data review, the study identifies patterns that can inform evidence-based protocol design — ultimately improving outcomes for patients undergoing ART treatment.
+        </p>
+        <p class="research-desc" style="margin-top:14px">
+          The work reflects my core conviction: that small, precisely measured variables in the laboratory can translate into transformative real-world outcomes for families.
+        </p>
+        <div class="research-meta">
+          <div class="meta-item">
+            <div class="meta-label">Field</div>
+            <div class="meta-val">Reproductive Medicine / ART</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Methodology</div>
+            <div class="meta-val">Clinical Statistical Analysis</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Tools</div>
+            <div class="meta-val">PSPP, MedCalc, Jamovi</div>
+          </div>
+          <div class="meta-item">
+            <div class="meta-label">Year</div>
+            <div class="meta-val">2025 – 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="research-visual">
+        <div style="font-size:13px;color:var(--text-muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px">Research Focus Areas</div>
+        <div class="finding-bar">
+          <div class="finding-label">ART Outcomes Research</div>
+          <div class="bar-track"><div class="bar-fill" style="--w:92%"></div></div>
+        </div>
+        <div class="finding-bar">
+          <div class="finding-label">Clinical Protocol Analysis</div>
+          <div class="bar-track"><div class="bar-fill" style="--w:85%"></div></div>
+        </div>
+        <div class="finding-bar">
+          <div class="finding-label">Statistical Methodology</div>
+          <div class="bar-track"><div class="bar-fill" style="--w:78%"></div></div>
+        </div>
+        <div class="finding-bar">
+          <div class="finding-label">Evidence-Based Practice</div>
+          <div class="bar-track"><div class="bar-fill" style="--w:88%"></div></div>
+        </div>
+        <div style="margin-top:20px;padding:20px;background:var(--bg-subtle);border-radius:10px">
+          <div style="font-size:11px;color:var(--text-accent);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px;font-weight:500">Scientific Interests</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px">
+            <span class="tag">Cryobiology</span>
+            <span class="tag">Preimplantation Genetics</span>
+            <span class="tag">Time-lapse Imaging</span>
+            <span class="tag">AI in Embryology</span>
+            <span class="tag">Lab Automation</span>
+            <span class="tag">Micromanipulation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Conferences -->
+<section id="conferences">
+  <div class="section-inner">
+    <div class="section-label">Conferences & Workshops</div>
+    <h2 class="section-title">Learning at the frontier</h2>
+    <p class="section-sub">Staying at the cutting edge of clinical embryology through international scientific engagement.</p>
+    <div class="conf-grid">
+      <div class="conf-card fade-in">
+        <div class="conf-icon">&#127942;</div>
+        <div class="conf-year">2025</div>
+        <div class="conf-name">13th International Congress — Academy of Clinical Embryologists (ACE)</div>
+        <div class="conf-detail">International congress bringing together leading embryologists, reproductive scientists and ART specialists from across the globe. Hosted in Bhubaneswar.</div>
+      </div>
+      <div class="conf-card fade-in">
+        <div class="conf-icon">&#128300;</div>
+        <div class="conf-year">2024</div>
+        <div class="conf-name">EmbVisage 1.0 — International Conference on Embryo Culture Systems</div>
+        <div class="conf-detail">Cutting-edge symposium on embryo culture systems and process control, hosted at IIT Hyderabad — bridging engineering precision with reproductive science.</div>
+      </div>
+      <div class="conf-card fade-in">
+        <div class="conf-icon">&#128203;</div>
+        <div class="conf-year">Workshop</div>
+        <div class="conf-name">Hands-on Sperm Selection in ART — From Principles to Practice</div>
+        <div class="conf-detail">Intensive practical workshop on sperm selection methodologies including MACS, IMSI and physiological selection — directly applicable to clinical practice.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Vision -->
+<section id="vision">
+  <div class="section-inner">
+    <div class="section-label">Future Vision</div>
+    <h2 class="section-title">Where science meets purpose</h2>
+    <p class="section-sub">The direction I am building toward — scientifically, professionally, and as a human being in healthcare.</p>
+    <div class="vision-grid">
+      <div class="vision-card fade-in">
+        <div class="vision-icon">&#9877;&#65039;</div>
+        <div class="vision-head">Clinical Excellence</div>
+        <div class="vision-body">To become a fully certified Senior Clinical Embryologist, leading IVF laboratory operations with the highest standards of precision, safety, and patient outcomes.</div>
+      </div>
+      <div class="vision-card fade-in">
+        <div class="vision-icon">&#128202;</div>
+        <div class="vision-head">Scientific Research</div>
+        <div class="vision-body">To contribute meaningful research to reproductive medicine — particularly in AI-assisted embryo selection, time-lapse morphokinetics, and PGT advancement.</div>
+      </div>
+      <div class="vision-card fade-in">
+        <div class="vision-icon">&#127758;</div>
+        <div class="vision-head">International Exposure</div>
+        <div class="vision-body">To pursue international fellowships and collaborations, bringing global perspectives back to reproductive healthcare in India and contributing to raising standards nationwide.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-inner">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Let's connect</h2>
+      <p class="contact-subtitle">
+        Whether you're an IVF clinic, fertility research institute, or a fellow scientist — I'd love to hear from you.
+      </p>
+      <div class="contact-card fade-in">
+        <div class="contact-items">
+          <div class="contact-row">
+            <div class="contact-ico">&#128222;</div>
+            <div>
+              <div class="contact-info-label">Mobile</div>
+              <div class="contact-info-val">+91 88614 09354</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-ico">&#9993;&#65039;</div>
+            <div>
+              <div class="contact-info-label">Email</div>
+              <div class="contact-info-val">laavanyadm2003@gmail.com</div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-ico">&#128100;</div>
+            <div>
+              <div class="contact-info-label">LinkedIn</div>
+              <div class="contact-info-val"><a href="https://www.linkedin.com/in/laavanya-dm-819b2525b" target="_blank" style="color:var(--text-accent);text-decoration:none;">linkedin.com/in/laavanya-dm</a></div>
+            </div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-ico">&#128205;</div>
+            <div>
+              <div class="contact-info-label">Location</div>
+              <div class="contact-info-val">Bengaluru, Karnataka, India</div>
+            </div>
+          </div>
+        </div>
+        <a href="mailto:laavanyadm2003@gmail.com" class="contact-cta">Send me an email &#8594;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-name">Laavanya D.M.</div>
+  <div class="footer-copy">&#169; 2025 · Clinical Embryologist · Bengaluru, India</div>
+</footer>
+
+<!-- Back to top -->
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">&#8593;</button>
+
+<script>
+// Theme
+function toggleTheme(){
+  const b=document.body;
+  b.dataset.theme=b.dataset.theme==='dark'?'light':'dark';
+}
+// Mobile menu
+function openMenu(){document.getElementById('mobileNav').classList.add('open')}
+function closeMenu(){document.getElementById('mobileNav').classList.remove('open')}
+
+// Loader
+window.addEventListener('load',()=>{
+  setTimeout(()=>{
+    document.getElementById('loader').classList.add('hidden');
+    startCounters();
+  },1600);
+});
+
+// Counters
+function countUp(id,target,duration){
+  const el=document.getElementById(id);
+  if(!el)return;
+  let start=0;
+  const step=target/((duration/1000)*60);
+  const timer=setInterval(()=>{
+    start+=step;
+    if(start>=target){start=target;clearInterval(timer)}
+    el.textContent=Math.floor(start);
+  },1000/60);
+}
+function startCounters(){
+  countUp('c1',20,1500);
+  countUp('c2',2,1200);
+  countUp('c3',4,1000);
+  countUp('c4',4,800);
+}
+
+// Back to top
+window.addEventListener('scroll',()=>{
+  const btt=document.getElementById('btt');
+  btt.classList.toggle('show',window.scrollY>400);
+});
+
+// Intersection Observer for animations
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      // Animate bars
+      e.target.querySelectorAll('.bar-fill').forEach(b=>b.classList.add('animated'));
+    }
+  });
+},{threshold:0.15});
+
+document.querySelectorAll('.fade-in,.timeline-item').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
